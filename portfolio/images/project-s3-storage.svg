@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img">
+  <title>Python and S3 file storage</title>
+  <rect width="400" height="220" fill="#e6f7ee"/>
+  <rect x="36" y="46" width="170" height="130" rx="10" fill="#1f2937"/>
+  <circle cx="54" cy="62" r="4" fill="#f87171"/><circle cx="68" cy="62" r="4" fill="#fbbf24"/><circle cx="82" cy="62" r="4" fill="#34d399"/>
+  <text x="52" y="94" font-size="12" fill="#86efac" font-family="monospace">$ python s3_manager.py</text>
+  <text x="52" y="114" font-size="12" fill="#e5e7eb" font-family="monospace">upload bucket file.txt</text>
+  <text x="52" y="134" font-size="12" fill="#93c5fd" font-family="monospace">Uploaded 1 file(s)</text>
+  <path d="M220 110h38" stroke="#16a34a" stroke-width="4" stroke-dasharray="7 5"/><path d="M258 101l14 9-14 9z" fill="#16a34a"/>
+  <path d="M290 76h80l-10 76a8 8 0 0 1-8 7h-44a8 8 0 0 1-8-7z" fill="#16a34a"/>
+  <ellipse cx="330" cy="76" rx="40" ry="10" fill="#4ade80"/>
+  <text x="330" y="124" font-size="20" font-weight="700" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif">S3</text>
+</svg>

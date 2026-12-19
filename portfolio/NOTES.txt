@@ -1,0 +1,22 @@
+Personal portfolio built with semantic HTML5, CSS3 and vanilla JavaScript, deployed to AWS S3 static website hosting.
+
+Sections: hero, about, technical skills, projects (with category filter), education, experience and contact.
+
+Front-end
+- Fully responsive (mobile-first breakpoints, hamburger menu), tested in device mode.
+- Dark/light theme (saved choice, follows system preference), scroll-reveal animations, animated skill bars, active-section highlighting.
+- Accessibility: semantic landmarks, skip link, ARIA labels, keyboard focus styles, alt text, prefers-reduced-motion support.
+- Contact form with client-side validation that opens the visitor's email app (S3 hosts static files only).
+
+Deployment
+1. Created an S3 bucket and disabled Block Public Access for that bucket only.
+2. Enabled static website hosting (index.html / error.html custom 404).
+3. Applied a least-privilege bucket policy (s3:GetObject only).
+4. Uploaded the site with 'aws s3 sync' (deploy/deploy.sh), so updates are one command.
+5. Custom DNS: bucket named after the domain, Route 53 alias A record to the S3 website endpoint.
+6. Tested the live URL: all sections, mobile layout, 404 page, form, and Lighthouse scores.
+Optional hardening: CloudFront + ACM certificate for HTTPS.
+
+Repo also contains deploy/ (bucket policy, website config, Route 53 record template, EC2 nginx user-data alternative) and a README with setup, DNS steps and troubleshooting.
+
+Learned: responsive design, accessibility, S3 hosting and bucket policies, DNS alias records, HTTP vs HTTPS limits of S3 website endpoints, simple CI-less deployment with the AWS CLI.

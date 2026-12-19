@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img">
+  <title>S3 static website</title>
+  <rect width="400" height="220" fill="#e0ecff"/>
+  <rect x="40" y="50" width="130" height="120" rx="10" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+  <rect x="40" y="50" width="130" height="22" rx="8" fill="#2563eb"/>
+  <rect x="54" y="86" width="70" height="8" rx="4" fill="#93b4f5"/><rect x="54" y="104" width="100" height="8" rx="4" fill="#c5d7fa"/><rect x="54" y="122" width="90" height="8" rx="4" fill="#c5d7fa"/>
+  <path d="M185 110h45" stroke="#2563eb" stroke-width="4" stroke-dasharray="7 5"/><path d="M230 101l14 9-14 9z" fill="#2563eb"/>
+  <path d="M262 80h96l-12 84a8 8 0 0 1-8 7h-56a8 8 0 0 1-8-7z" fill="#2563eb"/>
+  <ellipse cx="310" cy="80" rx="48" ry="12" fill="#60a5fa"/>
+  <text x="310" y="136" font-size="24" font-weight="700" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif">S3</text>
+</svg>

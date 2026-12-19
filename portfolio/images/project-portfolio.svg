@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img">
+  <title>Portfolio website layout</title>
+  <rect width="400" height="220" fill="#fdf0e3"/>
+  <rect x="60" y="28" width="280" height="164" rx="10" fill="#fff" stroke="#ea580c" stroke-width="3"/>
+  <rect x="60" y="28" width="280" height="20" rx="8" fill="#ea580c"/>
+  <circle cx="110" cy="100" r="24" fill="#fdba74"/>
+  <rect x="150" y="84" width="110" height="10" rx="5" fill="#1f2937"/><rect x="150" y="104" width="150" height="7" rx="3" fill="#d1d5db"/><rect x="150" y="118" width="120" height="7" rx="3" fill="#d1d5db"/>
+  <rect x="80" y="146" width="70" height="30" rx="6" fill="#fed7aa"/><rect x="165" y="146" width="70" height="30" rx="6" fill="#fed7aa"/><rect x="250" y="146" width="70" height="30" rx="6" fill="#fed7aa"/>
+</svg>
